@@ -6,9 +6,9 @@ let
 in
   pkgs.stdenv.mkDerivation rec {
     pname = "tt-rss";
-    version = "2026-10-18";
-    rev = "86c8385985fa6c91eb3b4d539a9852372db33b61";
-    hash = "sha256-OX1sc20upo3DxD4FALxqFSS1FUBCrAQkH0kLg+otivU=";
+    version = "2026-12-18";
+    rev = "22b127e602ed3ef29c479203c0c71bc04e0e7692";
+    hash = "sha256-q2Bx/Yj8BsgvVuPkBqFSzBImPO4hG/fp+VwMV8iuw9k=";
 
     src = pkgs.fetchFromGitHub {
       owner = "tt-rss";

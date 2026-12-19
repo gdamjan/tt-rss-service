@@ -8,7 +8,7 @@ pkgs.stdenv.mkDerivation rec {
     owner = "tt-rss";
     repo = "tt-rss-plugin-af-readability";
     rev = "c5412fd92eee49db589eff668e9cc8839bc16fcf";
-    hash = "sha256-OX1sc20upo3DxD4FALxqFSS1FUBCrAQkH0kLg+otivU=";
+    hash = "sha256-Rx5V1chVAM5X5vPKGX84+3B9l4w5y/UhOrgNhYG2C1A=";
   };
 
   dontBuild = true;
